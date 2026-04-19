@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    index.html — The single HTML file for our SPA
+    ============================================================
+    In an SPA (Single Page Application), there's only ONE HTML file.
+    JavaScript dynamically updates what's shown — no page reloads.
+    Vite injects the <script> and handles bundling automatically.
+  -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow — Task Manager</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
+  <link rel="stylesheet" href="/src/styles.css" />
+</head>
+<body>
+  <!--
+    #app is the root container.
+    Our JavaScript will render all page content inside this div.
+  -->
+  <div id="app"></div>
+
+  <!-- Entry point — type="module" enables ES module imports -->
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
